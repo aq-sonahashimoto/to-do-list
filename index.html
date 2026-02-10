@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <div class="copy-container">
+        <div class="title-wrapper">
+            <img class="title-img" src="https://www.hoiku-illust.com/wp-content/uploads/2023/04/7a65a97ac6e2af90f20aad02fe900c2b.png">
+            <h1>To-Do List</h1>
+            <span id="cheer-display" class="cheer-text"></span>
+        </div>
+    </div>
+    <div class="contents">
+        <table class="todo-table">
+            <tr>
+                <th>進行度</th>
+                <th>タスク</th>
+                <th>期限</th>
+                <th>優先度</th>
+                <th>担当者</th>
+                <th>備考欄✏️</th>
+            </tr>
+            <tr>
+                <td>
+                    <select onchange="checkStatus(this)">
+                        <option selected>To Do</option>
+                        <option>Doing</option>
+                        <option>Done</option>
+                    </select>
+                </td>
+                <td>〜</td>
+                <td><input type="date"></td>
+                <td>
+                    <select onchange="changePriorityColor(this)">
+                        <option selected> </option>
+                        <option>高</option>
+                        <option>中</option>
+                        <option>低</option>
+                    </select>
+                </td>
+                <td class="staff-cell">
+                    <select class="staff-select" onchange="showStaffCheer(this)">
+                        <option selected>○○さん</option>
+                        <option>本園さん</option>
+                        <option>野々村さん</option>
+                        <option>渡辺さん</option>
+                        <option>井上さん</option>
+                        <option>曽川さん</option>
+                        <option>橋本さん</option>
+                    </select>
+                </td>
+                <td>...</td>
+            </tr>
+            <tr>
+                <td>
+                    <select onchange="checkStatus(this)">
+                        <option selected>To Do</option>
+                        <option>Doing</option>
+                        <option>Done</option>
+                    </select>
+                </td>
+                <td>〜</td>
+                <td><input type="date"></td>
+                <td>
+                    <select onchange="changePriorityColor(this)">
+                        <option selected> </option>
+                        <option>高</option>
+                        <option>中</option>
+                        <option>低</option>
+                    </select>
+                </td>
+                <td class="staff-cell">
+                    <select class="staff-select" onchange="showStaffCheer(this)">
+                        <option selected>○○さん</option>
+                        <option>本園さん</option>
+                        <option>野々村さん</option>
+                        <option>渡辺さん</option>
+                        <option>井上さん</option>
+                        <option>曽川さん</option>
+                        <option>橋本さん</option>
+                    </select>
+                </td>
+                <td>...</td>
+            </tr>
+            <tr>
+                <td>
+                    <select onchange="checkStatus(this)">
+                        <option selected>To Do</option>
+                        <option>Doing</option>
+                        <option>Done</option>
+                    </select>
+                </td>
+                <td>〜</td>
+                <td><input type="date"></td>
+                <td>
+                    <select onchange="changePriorityColor(this)">
+                        <option selected> </option>
+                        <option>高</option>
+                        <option>中</option>
+                        <option>低</option>
+                    </select>
+                </td>
+                <td class="staff-cell">
+                    <select class="staff-select" onchange="showStaffCheer(this)">
+                        <option selected>○○さん</option>
+                        <option>本園さん</option>
+                        <option>野々村さん</option>
+                        <option>渡辺さん</option>
+                        <option>井上さん</option>
+                        <option>曽川さん</option>
+                        <option>橋本さん</option>
+                    </select>
+                </td>
+                <td>...</td>
+            </tr>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

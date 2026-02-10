@@ -1,0 +1,94 @@
+.copy-container h1 {
+    text-align: center;
+    color: black;
+    font-size: 40px;
+    font-family: serif;
+    letter-spacing: 4px;
+    display: inline-block; 
+}
+.todo-table {
+    width: 50%; 
+    margin: 0 auto; 
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 7px; 
+    overflow: hidden;
+    border: 1px solid #ddd;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    background-color: white;
+}
+.todo-table th {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #565050;
+    color: white;
+    padding: 9px;
+    font-size: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.todo-table td {
+    padding: 12px;
+    border: 1px solid #e6e5e5;
+    font-size: 14px;
+    text-align: center;
+}
+.row-done {
+    background-color: #d3d3d3 !important; 
+    color: #888;
+}
+.row-done select {
+    background-color: #d3d3d3 !important;
+    color: #888 !important;
+    text-decoration: none;
+    border-color: #bbb !important;
+}
+input[type="date"] {
+    font-family: inherit;
+    padding: 3px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #fff;
+}
+.row-done input[type="date"] {
+    background-color: #d3d3d3 !important;
+    color: #888 !important;
+    border-color: #bbb !important;
+}
+.todo-table th:first-child {
+    border-top-left-radius: 7px;
+}
+.todo-table th:last-child {
+    border-top-right-radius: 7px;
+}
+.todo-table tr:hover {
+    background-color: #fafafa;
+}
+.title-wrapper {
+    position: relative;
+    text-align: center;
+}
+.cheer-text {
+    position: absolute;
+    left: calc(55% + 120px);
+    top: 80%;
+    transform: translateY(-50%) translateX(-10px);
+    
+    font-size: 15px;
+    color: #cc5858;
+    font-weight: bold;
+    opacity: 0;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.cheer-text.show {
+    opacity: 1;
+    transform: translateY(-50%) translateX(0);
+}
+
+.title-img {
+    width: 70px;
+    height: 70px;
+    position: absolute;
+    right: calc(56% + 120px);
+    top: 40%;
+}
