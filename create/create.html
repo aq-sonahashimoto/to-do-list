@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <link rel="stylesheet" href="create.css">
+    <title>新規登録画面</title>
+</head>
+<body>
+    <div class="form-container">
+        <button type="button" class="back-link-btn" onclick="location.href='../index/index.html'">⬅︎</button>
+        <h2 class="form-title">新規登録画面</h2>
+        <form method="post" action="../index/index.html">
+            <p>タスク</p>
+            <input type="text">
+            <p>担当者 👤</p>
+            <select class="staff-select">
+                        <option> </option>
+                        <option>本園さん</option>
+                        <option>野々村さん</option>
+                        <option>渡辺さん</option>
+                        <option>井上さん</option>
+                        <option>曽川さん</option>
+                        <option>橋本さん</option>
+            </select>
+            <p>期限</p>
+            <input type="date">
+            <p>優先度</p>
+            <select name="priority">
+                <option> </option>
+                <option value="high">高</option>
+                <option value="medium">中</option>
+                <option value="low">低</option>
+            </select>
+            <p>進行度</p>
+            <select name="status" class="status-select">
+                <option> </option>
+                <option value="todo">To-Do（未着手）</option>
+                <option value="doing">Doing（進行中）</option>
+                <option value="done">Done（完了）</option>
+            </select>
+            <p>備考欄 ✏️</p>
+            <textarea></textarea>
+            <button type="submit" class="submit-btn">この内容で登録する</button>
+        </form>
+    </div>
+</body>
+</html> 

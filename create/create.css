@@ -1,0 +1,110 @@
+body {
+    background-color: #f0f2f5;
+    font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+.form-container {
+    background-color: #ffffff;
+    padding: 35px 40px;
+    border-radius: 13px; 
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    width: 80%;
+    max-width: 420px;
+}
+p {
+    font-size: 14px;
+    font-weight: bold;
+    color: #565050;
+    margin-bottom: 5px;
+    margin-top: 15px;
+}
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+    background-color: #fafafa;
+    transition: all 0.3s;
+}
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #3784d6;
+    background-color: #fff;
+    box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.1);
+}
+textarea {
+    height: 100px;
+    resize: vertical;
+}
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg,#2d6ddc, #3b95e3);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 25px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+.submit-btn:hover {
+    opacity: 0.9;
+    transform: scale(1.01);
+}
+.form-title {
+    text-align: center;
+    color: #333;
+    font-size: 22px;
+    margin-bottom: 10px;
+    position: relative;
+    padding-bottom: 5px;
+}
+.form-title::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 170px;
+    height: 2px;
+    background-color: #565050;
+    border-radius: 2px;
+}
+.form-container {
+    position: relative;
+}
+.back-link-btn {
+    position: absolute;
+    top: 25px;
+    left: 30px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: none;
+    background-color: #f0f2f5;
+    color: #555;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+.back-link-btn:hover {
+    background-color: #e2e5e9;
+    color: #007AFF;
+    transform: scale(1.2);
+}

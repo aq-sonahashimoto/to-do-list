@@ -23,6 +23,7 @@
                 <th>優先度</th>
                 <th>担当者</th>
                 <th>備考欄✏️</th>
+                <th>詳細</th>
             </tr>
             <tr>
                 <td>
@@ -54,6 +55,9 @@
                     </select>
                 </td>
                 <td>...</td>
+                <td>
+                    <button type="button" class="detail-btn" onclick="goToDetail(this)">＋</button>
+                </td>
             </tr>
             <tr>
                 <td>
@@ -85,6 +89,9 @@
                     </select>
                 </td>
                 <td>...</td>
+                <td>
+                    <button type="button" class="detail-btn" onclick="goToDetail(this)">＋</button>
+                </td>
             </tr>
             <tr>
                 <td>
@@ -116,9 +123,15 @@
                     </select>
                 </td>
                 <td>...</td>
+                <td>
+                    <button type="button" class="detail-btn" onclick="goToDetail(this)">＋</button>
+                </td>
             </tr>
         </table>
     </div>
     <script src="script.js"></script>
+    <div class="add-button">
+        <a class="btn" href="../create/create.html" >+ 新規登録</a>
+    </div>
 </body>
 </html>
